@@ -102,6 +102,10 @@ lockfree.nimble                   # tasks: test, examples, benchmarks, …
 
 ## 3. Build, test, and run
 
+- **Cross-workspace compiler caching:** `config.nims` and `.envrc` apply `-ffile-prefix-map` (mapping the physical checkout root to `/lockfree`) and configure `ccache` with `CCACHE_BASEDIR` and `CCACHE_NOHASHDIR=1`, while keeping `NIMCACHE` isolated per workspace (`nimcache/`). Set `CCACHE_DISABLE=1` or `POLYFORM_NO_CCACHE=1` to bypass `ccache`.
+- **Bounded test runner helpers:** `lockfree.nimble` provides `runSuite` (GNU `timeout --kill-after=10` with portable `scripts/bounded_run.nim` fallback; override with `LOCKFREE_TEST_TIMEOUT=<secs>`, `=0` for local debugging only) and `just test-fast` (`nimble testFast`) for fast Tier 1 unit test iteration.
+- **Canonical command surface:** `just` recipes (`just test`, `just test-fast`, `just test-unit`, `just lint`, `just fmt`, `just check-secrets`, `just protect-repo`) wrap the underlying `nimble` tasks.
+
 The package uses standard `nimble` tasks. Useful incantations:
 
 | Task | Command | What it does |
