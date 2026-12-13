@@ -1,0 +1,11 @@
+title = "lockfree gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowlist verified non-secret identifiers (bench-charts.js latency keys and vendored liblfds typedef)"
+regexes = [
+  '''^latency_p(?:50|95)_ns$''',
+  '''^lfds711_pal_uint_t$''',
+]
