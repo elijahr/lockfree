@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Upgraded Polyform Template (`v0.8.1` → `v0.9.0`)**:
+  - Migrated dependency version updates to Renovate-only (`.github/renovate.json` with `rangeStrategy: "update-lockfile"` and `**/*.nimble` grouping rules), removed `.github/dependabot.yml` and `.github/workflows/dependabot-verify.yml`, and added `.github/workflows/renovate-verify.yml`.
 - **Upgraded Polyform Template (`v0.2.2` → `v0.8.1`)**:
   - Added cross-workspace `ccache` + `-ffile-prefix-map` compiler caching (`config.nims`, `.envrc`), project-scoped `nimcache/` isolation (`nim.cfg`, `tests/config.nims`), bounded test runner helpers (`scripts/bounded_run.nim`, `lockfree.nimble` `runSuite` / `testFast`), repository security & branch protection automation (`scripts/protect_repo.py`, `.github/rulesets/main-protection.json`, `Secrets Scan` CI job), and `scripts/onboard.py` lifecycle tooling while preserving all `lockfree` CI matrix, nimble tasks, and DWCAS/Windows build customizations.
 - **Migrated `headerkit.toml` ABI Target to `NimBackend` (`headerkit.toml`)**:
