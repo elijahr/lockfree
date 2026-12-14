@@ -143,8 +143,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-
           save-always: true
@@ -274,8 +275,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-${{ matrix.cache-tag }}-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-${{ matrix.cache-tag }}-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-${{ matrix.cache-tag }}-
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-
@@ -402,8 +404,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-multinim-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-multinim-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-multinim-
           save-always: true
@@ -531,8 +534,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-chronos-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-chronos-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-chronos-
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-
@@ -603,8 +607,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-stress-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-stress-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-stress-
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-
@@ -672,8 +677,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-nimony-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-nimony-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-nimony-
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-
@@ -897,8 +903,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-${{ matrix.nim-version }}-${{ matrix.cache-tag }}-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-${{ matrix.nim-version }}-${{ matrix.cache-tag }}-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-${{ matrix.nim-version }}-${{ matrix.cache-tag }}-
             nimcache-${{ runner.os }}-${{ runner.arch }}-${{ matrix.nim-version }}-base-
@@ -1052,8 +1059,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-
           save-always: true
@@ -1141,8 +1149,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: |
+            nimcache
             ~/.cache/nim
-          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims') }}
+          key: nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-${{ hashFiles('src/**/*.nim', 'tests/**/*.nim', 'nim.cfg', 'config.nims', 'tests/config.nims') }}
           restore-keys: |
             nimcache-${{ runner.os }}-${{ runner.arch }}-stable-base-
           save-always: true
